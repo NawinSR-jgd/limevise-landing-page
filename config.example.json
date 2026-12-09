@@ -1,0 +1,9 @@
+{
+  "waitlist": {
+    "endpoint": "https://your-leads-api.example.com/api/public/leads",
+    "apiKey": "put-your-api-key-here",
+    "apiKeyHeader": "x-api-key",
+    "source": "Website",
+    "campaign": "Waitlist"
+  }
+}

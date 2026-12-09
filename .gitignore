@@ -1,0 +1,5 @@
+# holds the live API key: never commit it. Copy config.example.json to config.json on each machine / deployment.
+config.json
+.env
+.claude/
+node_modules/
